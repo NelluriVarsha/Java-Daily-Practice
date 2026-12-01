@@ -9,7 +9,6 @@ class Main {
         }
         int cs=a[0], ms=a[0];
         for(int i=1;i<n;i++){
-            // cs+=a[i];
             cs=Math.max(cs+a[i], a[i]);
             ms=Math.max(ms,cs);
         }
